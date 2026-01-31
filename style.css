@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2933;
+    background: #f5f7fa;
+}
+
+header {
+    background: #0f2a44;
+    color: #fff;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.hero {
+    height: 90vh;
+    background-image: url(bottle.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 320px;
+    justify-self: center;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 60px;
+    background: #ffffff;
+}
+
+.feature {
+    background: #f1f5f9;
+    padding: 24px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.pro {
+    display: flex;
+    justify-content: center;
+}
+
+.order {
+    display: flex;
+    justify-content: center;
+}
+
+.super {
+    display: flex;
+    justify-content: center;
+}
+
+.price-box {
+    display: flex;
+    justify-content: right;
+    margin-top: 40px;
+    margin-right: 40px;
+    margin-bottom: 70px;
+}
+
+.foot {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    background-color: #093ca8;
+    width: 100%;
+    padding: 40px 20px;
+
+
+}
+
+.facts {
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+
+}
